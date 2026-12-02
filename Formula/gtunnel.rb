@@ -5,23 +5,23 @@ class Gtunnel < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.53/gtunnel-macos-arm64-v0.3.53.tar.gz"
-      sha256 "54394a69d7037d67de831b50d99f06dd99287c6e4d2e42bc139078ddb3f0075a"
+      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.54/gtunnel-macos-arm64-v0.3.54.tar.gz"
+      sha256 "978fa5ce23106c3fd1e9478f8ac23d62004ba31e7ba90145172f37176af1b807"
     end
     on_intel do
-      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.53/gtunnel-macos-intel-v0.3.53.tar.gz"
-      sha256 "a1ce9888f7f5f5b7103a8525e10aeb55d5972e5a0755793fc9b043ee47f7f600"
+      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.54/gtunnel-macos-intel-v0.3.54.tar.gz"
+      sha256 "78b93a7a487a5c00e476aca29e787668151897f8ba507bb8f6d8cdc01211dd1b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.53/gtunnel-linux-arm64-v0.3.53.tar.gz"
-      sha256 "2a6c15518861d600c7f12c7e456f57a9f710a7b18cf767f31bfb297e1ecbd9c9"
+      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.54/gtunnel-linux-arm64-v0.3.54.tar.gz"
+      sha256 "98d6fec15866c7365476b6d7e79148736553b7019acbe71a2883f9e85a00d343"
     end
     on_intel do
-      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.53/gtunnel-linux-amd64-v0.3.53.tar.gz"
-      sha256 "da99e4dbf41298a9b06991a6110b61c5e65e938781e197ccfa4a625d09714e88"
+      url "https://github.com/gcheliz/gtunnel/releases/download/v0.3.54/gtunnel-linux-amd64-v0.3.54.tar.gz"
+      sha256 "52b752c27e5c1e04b775855ad20d278c2f8cd0a091131e1c7cc644b9cc4bec1d"
     end
   end
 
